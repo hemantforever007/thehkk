@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hemant Kumar Kaushik, in 3D</title><meta name="description" content="Walk through Hemant Kumar Kaushik’s career and iOS apps in a 3D garden house."><meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob:"><link rel="icon" href="data:,"><link rel="stylesheet" href="house.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script></head><body>
+<canvas id="c" aria-label="A 3D garden at dusk: an iron gate, a glass hallway of career years, and a glass room with an app cabinet"></canvas>
+<nav><a class="brand" href="#gate"><b>h</b>theHKK</a><div class="tabs"><a href="#gate">Gate</a><a href="#career/1">Career</a><a href="#room">Room</a><a href="#apps">Apps</a><a href="#about">About</a></div><div class="ends"><a class="cta" href="../">Simple version</a><a class="cta" id="mail">Get in touch</a></div></nav>
+<div id="bar" hidden><button id="back">Back</button><button id="prev" aria-label="Previous">←</button><span id="cap" aria-live="polite"></span><button id="next" aria-label="Next">→</button><a id="link" target="_blank" rel="noopener"></a></div>
+<div id="tip" hidden></div>
+<div id="mv"><div id="sounds" role="group" aria-label="Sounds" hidden><label><input type="checkbox" id="s-night">Night crickets</label><label><input type="checkbox" id="s-steps">Footsteps</label><label><input type="checkbox" id="s-clicks">Gate and clicks</label><button id="s-all">Turn all off</button></div>
+<button id="cam" aria-pressed="false">Use my webcam</button><button id="mid" hidden>Recentre</button><button id="snd" aria-expanded="false" aria-controls="sounds">Sound</button><label class="range">Movement <input id="range" type="range" min="0.2" max="1.4" step="0.05" value="1"></label></div>
+<div id="toast" role="status"></div>
+<section id="start" aria-label="How to look around" hidden><p><b>How do you want to look around?</b><span>With the webcam, the garden shifts as you move your head. The video never leaves this device.</span></p><div><button id="s-cam">Use my webcam</button><button id="s-mouse">Mouse and scroll</button></div></section>
+<section id="view" role="dialog" aria-modal="true" aria-labelledby="vname" hidden>
+<canvas id="pc" aria-label="A 3D phone. Drag to turn it."></canvas>
+<button id="vclose" aria-label="Put the phone back">Close</button>
+<div id="vbar"><p><b id="vname"></b><span id="vcap" aria-live="polite"></span></p>
+<div class="row"><button id="vprev" aria-label="Previous screen">←</button><button id="vnext" aria-label="Next screen">→</button><button id="vflip">Turn over</button>
+<div id="folds"><div id="pre"><button data-f="closed">Folded</button><button data-f="half">Half</button><button data-f="open">Open</button></div><input id="fold" type="range" min="0" max="180" value="180" aria-label="Fold angle"></div>
+<div id="sw" role="group" aria-label="Phone colour"></div><a id="vlink" target="_blank" rel="noopener">App Store</a></div></div></section>
+<div id="load"><p>Lighting the candles…</p><i></i><a href="../">Skip to the simple version</a></div>
+<script type="module" src="garden.js"></script></body></html>

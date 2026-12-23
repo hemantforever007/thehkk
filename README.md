@@ -6,7 +6,8 @@ hosted on GitHub Pages at [thehkk.com](https://thehkk.com).
 ## Structure
 
 ```
-/                        Portfolio (about, skills, contact)
+/                        Portfolio, 2D (generated)
+/3d/                     The same content as a 3D garden, with optional head tracking
 /apps/                   All apps
 /apps/<app>/             App page
 /apps/<app>/privacy/     Privacy policy  → use in App Store Connect
@@ -27,7 +28,25 @@ URLs for App Store Connect (don't change these once submitted):
 | Staff Book | `https://thehkk.com/apps/staffbook/privacy/` | `https://thehkk.com/apps/staffbook/support/` |
 | Fold Terminal | `https://thehkk.com/apps/foldterminal/privacy/` | `https://thehkk.com/apps/foldterminal/support/` |
 
-## Design system
+## The 2026 redesign
+
+- The home page and the pages of the live apps are **generated**. Don't edit those
+  HTML files. Edit `3d/content.js` (jobs, stats, app list), `3d/details.js` (app
+  texts) or `tools/appinfo.js` (features, pricing), then run
+  `node tools/build-site.mjs`. The 3D garden reads the same files, so both match.
+- To mark an app as live, set its status in `3d/content.js` to `On the App Store`,
+  give it texts in `3d/details.js` and `tools/appinfo.js`, and add its phone picture
+  as `img/<app>.webp`.
+- Styles: `assets/main.css` for the generated pages, `3d/house.css` for the garden.
+- `/3d/` has no analytics, and its page rules let it contact this site only. The
+  webcam picture is processed in the browser and never sent anywhere.
+- The previous site is kept in the `old-site` branch.
+
+## Older pages
+
+This part covers the pages that keep the previous design: the apps hub, Vastu,
+Nakshatra, and every privacy and support page.
+
 
 All styling lives in `assets/site.css`, ported from the Claude Design project
 "theHKK Apps". The whole palette derives from `--ink` and `--paper`; dark mode

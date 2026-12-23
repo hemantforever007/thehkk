@@ -1,0 +1,7 @@
+Furniture, materials and lighting image: Poly Haven (polyhaven.com), CC0.
+3D library: three.js, MIT (vendor/three-LICENSE).
+Fonts: Geist and Kalam, SIL Open Font License.
+Sounds, all CC0 from OpenGameArt.org: "Creaky Door Hinge (spooky)", "Iron door", "Crickets ambient noise, loopable" by Wolfgang_,
+"Fantozzi's Footsteps" by Fantozzi, "100 CC0 metal and wood SFX", "100 CC0 SFX". Trimmed, filtered and re-pitched.
+Phones: modelled for this page from Apple's published dimensions. iPhone is a trademark of Apple Inc.; no Apple files are used.
+Head tracking: MediaPipe Face Landmarker 0.10.21 by Google, Apache License 2.0 (vendor/vision/LICENSE). It runs in the browser; no video leaves the device.
