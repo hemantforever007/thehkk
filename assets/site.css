@@ -241,6 +241,7 @@ main { padding-top: 64px; padding-bottom: 88px; }
 .app-card .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
 .app-icon { width: 62px; height: 62px; border-radius: 15px; box-shadow: 0 6px 18px -8px rgba(var(--shadow-rgb), .4); display: block; }
 .app-name { margin-top: 26px; font-size: 25px; font-weight: 600; letter-spacing: -.02em; }
+.app-cat { margin-top: 5px; font-size: 15px; font-weight: 500; line-height: 1.4; }
 .app-desc { margin-top: 7px; font-size: 15px; line-height: 1.55; color: var(--muted-2); min-height: 48px; }
 .app-foot {
   margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line);
