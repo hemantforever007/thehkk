@@ -60,7 +60,7 @@ for (const [from, id] of Object.entries(REDIRECTS)) {
 // A page marked noindex or that only forwards elsewhere is left out. The date is the page's last commit, or today if it has uncommitted changes.
 const git = (...a) => { try { return execFileSync("git", a, { encoding: "utf8" }).trim(); } catch { return ""; } };
 const paths = ["", "apps/", ...readdirSync("apps").sort().map(d => `apps/${d}/`)].filter(p => { const f = `${p}index.html`; return existsSync(f) && !/name="robots"[^>]*noindex|http-equiv="refresh"/i.test(readFileSync(f, "utf8")); });
-const date = f => (!git("status", "--porcelain", "--", f) && git("log", "-1", "--format=%cs", "--", f)) || new Date().toISOString().slice(0, 10);
+const date = f => (!git("status", "--porcelain", "--", f) && git("log", "-1", "--format=%cs", "--", f)) || new Date().toLocaleDateString("sv");
 writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${map(paths, p => `<url><loc>${SITE}${p}</loc><lastmod>${date(`${p}index.html`)}</lastmod></url>`)}
