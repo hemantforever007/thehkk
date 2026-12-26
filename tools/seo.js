@@ -26,7 +26,7 @@ export const SEO = {
     title: "GymLoop — Workout Tracker & Push Pull Legs Log | theHKK",
     cat: "Gym workout tracker and push pull legs log", type: "HealthApplication", os: "iOS 17.0 or later",
     desc: "GymLoop is a gym workout tracker for iPhone, for lifters on push pull legs or another rotating split who don’t train on fixed weekdays.",
-    sum: "GymLoop is a gym workout tracker and push pull legs log for iPhone, for lifters who follow a rotating split instead of fixed weekdays. It remembers where you are in the rotation, so a missed day never breaks the plan, and it needs no account. The core tracker is free; GymLoop Pro is optional, as a monthly or yearly subscription or a one-time lifetime purchase.",
+    sum: "GymLoop is a gym workout tracker and push pull legs log for iPhone, for lifters who follow a rotating split instead of fixed weekdays. It remembers where you are in the rotation, so a missed day never breaks the plan, and it needs no account. The core tracker is free, with your full workout history; GymLoop Pro is optional, as a monthly or yearly subscription or a one-time lifetime purchase.",
     offers: FREE, related: ["fastring"] },
   lagna: {
     title: "Lagna — Shubh Muhurat & Hindu Wedding Dates Planner | theHKK",

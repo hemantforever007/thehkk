@@ -202,10 +202,10 @@ export const INFO = {
   ],
   "ph": "Free and Pro.",
   "p": [
-   "The core of the app is free, and stays free. Free covers the workout loop and rotation, the split editor, your last 30 days of history, the heatmap and streaks, the BMI card, reminders, Siri Shortcuts, home-screen widgets, and iCloud sync.",
-   "Pro adds unlimited history, the Trends dashboard, the progress-photo studio, custom body measurements, Apple Health workout import, and Live Activity with Lock Screen widgets.",
+   "The core of the app is free, and stays free. Free covers the workout loop and rotation, the split editor, your full workout history, the heatmap and streaks, the BMI card, reminders, Siri Shortcuts, home-screen widgets, and iCloud sync.",
+   "Pro adds the Apple Watch app, the full Trends dashboard, the progress-photo studio, custom body measurements, and Apple Health workout import.",
    "Prices shown are US pricing; the App Store converts to your local currency. Subscriptions renew automatically until cancelled, and you can cancel any time in iOS Settings — the support page has the steps.",
-   "Your data is never held hostage. If a subscription lapses, nothing is hidden or deleted — older history simply collapses behind the unlock row and comes straight back if you resubscribe."
+   "Your data is never held hostage. If a subscription lapses, nothing is hidden or deleted — your full workout history stays free to view."
   ]
  },
  "lagna": {
