@@ -37,6 +37,11 @@ URLs for App Store Connect (don't change these once submitted):
 - To mark an app as live, set its status in `3d/content.js` to `On the App Store`,
   give it texts in `3d/details.js` and `tools/appinfo.js`, and add its phone picture
   as `img/<app>.webp`.
+- Search: `tools/seo.js` holds each live app's page title, description, category, opening
+  paragraph, structured-data prices and related apps, plus the short addresses such as
+  `/fold-terminal`. Keep its claims and prices the same as the App Store listing. The build
+  also writes `robots.txt` and `sitemap.xml`, which lists every page found in `apps/`, so run
+  it after editing the hand-written pages (apps hub, Vastu, Nakshatra) too.
 - Styles: `assets/main.css` for the generated pages, `3d/house.css` for the garden.
 - `/3d/` has no analytics, and its page rules let it contact this site only. The
   webcam picture is processed in the browser and never sent anywhere.

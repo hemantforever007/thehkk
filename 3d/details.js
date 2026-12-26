@@ -150,7 +150,7 @@ export const DETAILS = {
    "staffbook-06-hindi",
    "staffbook-07-privacy"
   ],
-  "store": "https://apps.apple.com/in/app/staff-book-maid-salary-log/id6809157273"
+  "store": "https://apps.apple.com/app/staff-book-maid-salary-log/id6809157273"
  },
  "foldterminal": {
   "tag": "SSH with a real keyboard.",
