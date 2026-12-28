@@ -24,7 +24,7 @@ URLs for App Store Connect (don't change these once submitted):
 | GymLoop  | `https://thehkk.com/apps/gymloop/privacy/`  | `https://thehkk.com/apps/gymloop/support/`  |
 | Vastu    | `https://thehkk.com/apps/vastu/privacy/`    | `https://thehkk.com/apps/vastu/support/`    |
 | Lagna    | `https://thehkk.com/apps/lagna/privacy/`    | `https://thehkk.com/apps/lagna/support/`    |
-| Nakshatra | `https://thehkk.com/apps/nakshatra/privacy/` | `https://thehkk.com/apps/nakshatra/support/` |
+| Dhruvtara (was Nakshatra; address kept) | `https://thehkk.com/apps/nakshatra/privacy/` | `https://thehkk.com/apps/nakshatra/support/` |
 | Staff Book | `https://thehkk.com/apps/staffbook/privacy/` | `https://thehkk.com/apps/staffbook/support/` |
 | Fold Terminal | `https://thehkk.com/apps/foldterminal/privacy/` | `https://thehkk.com/apps/foldterminal/support/` |
 
@@ -41,7 +41,7 @@ URLs for App Store Connect (don't change these once submitted):
   paragraph, structured-data prices and related apps, plus the short addresses such as
   `/fold-terminal`. Keep its claims and prices the same as the App Store listing. The build
   also writes `robots.txt` and `sitemap.xml`, which lists every page found in `apps/`, so run
-  it after editing the hand-written pages (apps hub, Vastu, Nakshatra) too.
+  it after editing the hand-written pages (apps hub, Vastu, Dhruvtara) too.
 - Styles: `assets/main.css` for the generated pages, `3d/house.css` for the garden.
 - `/3d/` has no analytics, and its page rules let it contact this site only. The
   webcam picture is processed in the browser and never sent anywhere.
@@ -50,7 +50,7 @@ URLs for App Store Connect (don't change these once submitted):
 ## Older pages
 
 This part covers the pages that keep the previous design: the apps hub, Vastu,
-Nakshatra, and every privacy and support page.
+Dhruvtara, and every privacy and support page.
 
 
 All styling lives in `assets/site.css`, ported from the Claude Design project
