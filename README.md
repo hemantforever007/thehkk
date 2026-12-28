@@ -24,7 +24,7 @@ URLs for App Store Connect (don't change these once submitted):
 | GymLoop  | `https://thehkk.com/apps/gymloop/privacy/`  | `https://thehkk.com/apps/gymloop/support/`  |
 | Vastu    | `https://thehkk.com/apps/vastu/privacy/`    | `https://thehkk.com/apps/vastu/support/`    |
 | Lagna    | `https://thehkk.com/apps/lagna/privacy/`    | `https://thehkk.com/apps/lagna/support/`    |
-| Dhruvtara (was Nakshatra; address kept) | `https://thehkk.com/apps/nakshatra/privacy/` | `https://thehkk.com/apps/nakshatra/support/` |
+| Dhruvtara | `https://thehkk.com/apps/dhruvtara/privacy/` | `https://thehkk.com/apps/dhruvtara/support/` |
 | Staff Book | `https://thehkk.com/apps/staffbook/privacy/` | `https://thehkk.com/apps/staffbook/support/` |
 | Fold Terminal | `https://thehkk.com/apps/foldterminal/privacy/` | `https://thehkk.com/apps/foldterminal/support/` |
 

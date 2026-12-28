@@ -54,4 +54,5 @@ export const REDIRECTS = {
   "fold-terminal": "foldterminal", "foldterminal": "foldterminal", "apps/fold-terminal": "foldterminal",
   "staff-book": "staffbook", "staffbook": "staffbook", "apps/staff-book": "staffbook",
   "panchang": "panchang", "fastring": "fastring", "worth": "worth", "gymloop": "gymloop", "lagna": "lagna",
+  "dhruvtara": "dhruvtara", "apps/nakshatra": "dhruvtara",   // the old name; its privacy and support pages forward too, the first release links to them
 };

@@ -114,7 +114,7 @@ export const DETAILS = {
   ],
   "store": "https://apps.apple.com/app/lagna-shubh-muhurat-planner/id6799018363"
  },
- "nakshatra": {
+ "dhruvtara": {
   "tag": "Meet the nine planets of Jyotish, each with a face, a mood and a voice.",
   "intro": "Dhruva, the pole star, introduces you to the nine planets, shows you where they are tonight, and helps you read your own kundli and dasha. The bigger a face, the stronger that planet is in your chart. Everything is worked out on your device.",
   "head": "Readings, not predictions.",
