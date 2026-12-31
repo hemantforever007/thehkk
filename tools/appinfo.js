@@ -351,10 +351,11 @@ export const INFO = {
     "On device only"
    ]
   ],
-  "ph": "Free for 7 days, then your choice.",
+  "ph": "5 free sessions, then your choice.",
   "p": [
-   "Every feature is free for 7 days. After that, pick whichever suits you.",
-   "All purchases go through Apple — I never see your payment details. You can cancel the subscription any time in Settings › Apple Account › Subscriptions; the support page has the details."
+   "Your first 5 sessions are free, with every feature. A session counts only when your server accepts the login; failed attempts and reconnecting a dropped connection in the same tab don’t count. After that, you need Pro Monthly, Pro Yearly or the one-time Lifetime purchase to connect.",
+   "Eligible subscribers can start Pro Yearly with a 7-day free trial. Subscriptions renew automatically until you cancel.",
+   "All purchases go through Apple — I never see your payment details. You can cancel a subscription any time in Settings › Apple Account › Subscriptions; the support page has the details."
   ]
  }
 };

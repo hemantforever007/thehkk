@@ -44,9 +44,9 @@ export const SEO = {
     title: "Fold Terminal — SSH Client for iPhone Duo | theHKK",
     cat: "SSH client and terminal emulator for iPhone Duo", type: "DeveloperApplication", os: "iOS 27.0 or later",
     desc: "Fold Terminal is an SSH client and terminal emulator for iPhone Duo and other iPhones, for developers and admins who manage servers from their phone.",
-    sum: "Fold Terminal is an SSH client and terminal emulator for iPhone, built first for iPhone Duo, for developers and admins who manage servers from their phone. Half-fold an iPhone Duo and it becomes a pocket laptop, with the terminal on top and a full terminal keyboard below. Keys stay in the device Keychain and there is no account. It is free for 7 days, then a yearly subscription or a one-time lifetime purchase.",
-    offers: [["9.99", "Fold Terminal Pro, yearly subscription"], ["29.99", "Fold Terminal Lifetime, one-time purchase"]],
-    price: "In the US it costs $9.99 a year or $29.99 once. The App Store shows the price in your own currency.",
+    sum: "Fold Terminal is an SSH client and terminal emulator for iPhone, built first for iPhone Duo, for developers and admins who manage servers from their phone. Half-fold an iPhone Duo and it becomes a pocket laptop, with the terminal on top and a full terminal keyboard below. Keys stay in the device Keychain and there is no account. The first 5 sessions are free with every feature, then it is a monthly or yearly subscription or a one-time lifetime purchase.",
+    offers: [["1.99", "Fold Terminal Pro, monthly subscription"], ["9.99", "Fold Terminal Pro, yearly subscription"], ["29.99", "Fold Terminal Lifetime, one-time purchase"]],
+    price: "In the US it costs $1.99 a month, $9.99 a year or $29.99 once. The App Store shows the price in your own currency.",
     related: [] },
 };
 // Short addresses people are likely to guess. GitHub Pages has no server redirects, so each becomes a small forwarding page.
